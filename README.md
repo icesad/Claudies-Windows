@@ -21,9 +21,9 @@ Windows 上的 Claude Desktop 有两种安装形态:
 | **Electron .exe 版**(官网 `Claude Setup.exe`) | `%LOCALAPPDATA%\AnthropicClaude` | ✅ 支持,可同时并排开多个隔离账号 |
 | **微软商店 / MSIX 打包版** | `%LOCALAPPDATA%\Packages\Claude_xxx\` | ❌ 通过打包应用 ID 启动,不接受 `--user-data-dir`,无法隔离启动 |
 
-**经检测,你当前装的是 MSIX 商店版**,数据在
-`...\AppData\Local\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude\`。
-要让本工具完整生效,请按下面"安装官方 .exe 版"一节操作。
+**请先确认你安装的 Claude Desktop 类型。** 本工具目前面向支持 `--user-data-dir` 参数的 Electron `.exe` 版本；MSIX / 微软商店版暂不支持本工具的多配置隔离启动方式。
+
+你可以运行 `claudies detect` 检查安装情况。如果只检测到 MSIX / 微软商店版，请参考下面“安装官方 .exe 版”一节，并以官方当前提供的安装包及实际检测结果为准。
 
 ### 安装官方 .exe 版
 
